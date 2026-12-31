@@ -110,6 +110,7 @@ void keyboard_post_init_user(void) {
   //debug_mouse=true;
 };
 
+/*
 #if defined(ENCODER_MAP_ENABLE)
 const uint16_t PROGMEM encoder_map[][2][2] = {
     [0] =   { ENCODER_CCW_CW(KC_MS_WH_UP, KC_MS_WH_DOWN), ENCODER_CCW_CW(KC_VOLD, KC_VOLU)  },
@@ -121,6 +122,7 @@ const uint16_t PROGMEM encoder_map[][2][2] = {
     //                  Encoder 1                                     Encoder 2
 };
 #endif
+*/
 
 const uint16_t PROGMEM symbol_layer[] = {MO(_NAV), MO(_MOD), COMBO_END};
 combo_t key_combos[] = {
