@@ -16,7 +16,7 @@
   */
 #include QMK_KEYBOARD_H
 #include "oled.c"
-#include "encoder.c"
+//#include "encoder.c"
 
 // Each layer gets a name for readability, which is then used in the keymap matrix below.
 // The underscores don't mean anything - you can have a layer called STUFF or any other name.
@@ -101,6 +101,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   //└────────┴────────┴────────┴────────┘    └────────┘   └────────┴────────┘       └────────┴────────┘   └────────┘    └────────┴────────┴────────┴────────┘
   ),
 
+/*
 };
 void keyboard_post_init_user(void) {
   // Customise these values to desired behaviour
@@ -109,6 +110,7 @@ void keyboard_post_init_user(void) {
   //debug_keyboard=true;
   //debug_mouse=true;
 };
+*/
 
 /*
 #if defined(ENCODER_MAP_ENABLE)
