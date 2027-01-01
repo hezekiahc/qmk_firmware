@@ -44,7 +44,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define WS2812_DI_PIN GP15
 #define RGBLED_NUM 80
 #define RGBLED_SPLIT {40, 40}
-#define RGBLIGHT_LED_COUNT RGBLED_NUM
+#define RGBLIGHT_LED_COUNT 80
 /* serial.c configuration for split keyboard */
 //#define WS2812_PIO_USE_PIO1 // Force the usage of PIO1 peripheral, by default the WS2812 implementation uses the PIO0 peripheral
 /* #define SERIAL_USART_FULL_DUPLEX   // Enable full duplex operation mode. */
